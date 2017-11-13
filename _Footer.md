@@ -1,0 +1,1 @@
+©2017 Sherwood High School GWC Club
